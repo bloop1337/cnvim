@@ -1,0 +1,5 @@
+{
+  "dired.nvim": { "branch": "main", "commit": "7cf5ceb69a6bbea547f97397fa5310b1571eb03a" },
+  "lazy.nvim": { "branch": "main", "commit": "306a05526ada86a7b30af95c5cc81ffba93fef97" },
+  "nui.nvim": { "branch": "main", "commit": "10fc361835c856ba4233ef5ea135b919bf3dce97" }
+}
